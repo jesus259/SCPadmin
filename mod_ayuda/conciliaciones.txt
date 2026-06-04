@@ -1,0 +1,19 @@
+EFECTUAR CONCILIACIONES BANCARIAS
+
+REQUISITO: ESTADO DE CUENTA BANCARIO
+
+1) CARGA DE PAGOS REALIZADOS
+MENU > PRESUPUESTO > HISTORICO > OP XXX > MENU ACCION > PAGOS
+Se registran los pagos realizados en los movimientos presupuestarios segun Banco, Tipo y Monto.
+
+2) VERIFICACION DE PAGOS SEGUN ESTADO DE CUENTA BANCARIO
+MENU > FINANZAS > BANCOS > SELECCIONAR BANCO
+En esta pantalla se efectua la verificacion de cada pago en TRANSITO contra el estado de cuenta correspondiente y se le asigna la fecha de pago y la descripcion del pago
+
+3) GENERACION DE CONCILIACION BANCARIA MENSUAL
+MENU > FINANZAS > CONCILIACION > SELECIONAR BANCO
+- Se selecciona el BANCO y el MES a conciliar.
+- En caso de que el mes ya este conciliado, el sistema pasara directamente al formato de conciliacion.
+- En caso de que el mes no este conciliado, el sistema pedirá el saldo segun banco y procederá a mostrar el formato de conciliación.
+- En la parte inferior izquierda del formato se podrá observar si la conciliación ha sido efectuada correctamente o no.
+
