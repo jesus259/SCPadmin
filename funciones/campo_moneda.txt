@@ -1,0 +1,17 @@
+MOSTRANDO Y ENVIANDO EN HTML
+
+$monto = formato_moneda(abs($total_movimiento["total_deuda"]),"ITALIANO");
+
+
+<input name="monto" type="text" id="monto" maxlength="20" required autocomplete="off" placeholder="0,00"               
+style="width:120px; text-align: right" onKeyPress="return solo_numeros(event)" onKeyUp="AmountFormatter(this.id);" 
+value="<?php echo $monto; ?>"
+>
+
+
+
+RECIBIENDO EN PHP
+
+$parametro = parametro($id_movimiento);	
+	$monto = formato_moneda($_REQUEST['monto'],"AMERICANO");
+	$monto = $parametro.$monto;

@@ -1,0 +1,6 @@
+<?php
+include("../main/conexion.php");
+$usuario = $_SESSION[$bd_base.'_usuario'];
+session_destroy();
+header('Location: ../login/index.php');
+?>
