@@ -1,0 +1,16 @@
+MOVER UNA COLUMNA DE LUGAR
+--------------------------
+
+Imaginemos una tabla MySQL que contiene los siguiente campos:
+
+id | nombre | telefono | email
+
+… y queremos reordenar estos campos en la tabla, de forma que queden así:
+
+id | nombre | email | telefono
+
+Esta reordenación podemos realizarla de una forma relativamente sencilla mediante una consulta MySQL de la forma:
+
+ALTER table `tabla`
+   MODIFY COLUMN `columna` tipo_datos
+   AFTER `columna2`

@@ -1,0 +1,9 @@
+INSTRUCCIONES GITLAB
+
+git config --global user.name "Ezequiel Martinez"
+git config --global user.email "eamp50@gmail.com"
+git clone https://gitlab.com/eamp1985/scp.git
+
+git add .
+git commit -m "v1.0"
+git push origin master
